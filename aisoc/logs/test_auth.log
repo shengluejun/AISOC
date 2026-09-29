@@ -1,0 +1,29 @@
+Sep 13 10:00:00 server sshd[1001]: Accepted password for alice from 10.0.0.10 port 50001 ssh2
+
+Sep 13 10:05:00 server sshd[1002]: Failed password for bob from 10.0.0.20 port 50002 ssh2
+Sep 13 10:07:00 server sshd[1003]: Failed password for bob from 10.0.0.20 port 50003 ssh2
+
+Sep 13 10:10:00 server sshd[1010]: Failed password for root from 185.12.44.8 port 51001 ssh2
+Sep 13 10:10:20 server sshd[1011]: Failed password for root from 185.12.44.8 port 51002 ssh2
+Sep 13 10:10:40 server sshd[1012]: Failed password for root from 185.12.44.8 port 51003 ssh2
+Sep 13 10:11:00 server sshd[1013]: Failed password for root from 185.12.44.8 port 51004 ssh2
+Sep 13 10:11:20 server sshd[1014]: Failed password for root from 185.12.44.8 port 51005 ssh2
+
+Sep 13 10:20:00 server sshd[1020]: Failed password for admin from 203.0.113.50 port 52001 ssh2
+Sep 13 10:20:20 server sshd[1021]: Failed password for root from 203.0.113.50 port 52002 ssh2
+Sep 13 10:20:40 server sshd[1022]: Failed password for alice from 203.0.113.50 port 52003 ssh2
+Sep 13 10:21:00 server sshd[1023]: Failed password for bob from 203.0.113.50 port 52004 ssh2
+Sep 13 10:21:20 server sshd[1024]: Failed password for test from 203.0.113.50 port 52005 ssh2
+
+Sep 13 10:30:00 server sshd[1030]: Failed password for root from 198.51.100.25 port 53001 ssh2
+Sep 13 10:30:20 server sshd[1031]: Failed password for root from 198.51.100.25 port 53002 ssh2
+Sep 13 10:30:40 server sshd[1032]: Failed password for root from 198.51.100.25 port 53003 ssh2
+Sep 13 10:31:00 server sshd[1033]: Failed password for root from 198.51.100.25 port 53004 ssh2
+Sep 13 10:31:20 server sshd[1034]: Failed password for root from 198.51.100.25 port 53005 ssh2
+Sep 13 10:31:40 server sshd[1035]: Accepted password for root from 198.51.100.25 port 53006 ssh2
+
+Sep 13 11:00:00 server sshd[1040]: Failed password for admin from 192.0.2.77 port 54001 ssh2
+Sep 13 12:00:00 server sshd[1041]: Failed password for admin from 192.0.2.77 port 54002 ssh2
+Sep 13 13:00:00 server sshd[1042]: Failed password for admin from 192.0.2.77 port 54003 ssh2
+Sep 13 14:00:00 server sshd[1043]: Failed password for admin from 192.0.2.77 port 54004 ssh2
+Sep 13 15:00:00 server sshd[1044]: Failed password for admin from 192.0.2.77 port 54005 ssh2
