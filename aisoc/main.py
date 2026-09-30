@@ -1,15 +1,15 @@
 import os
 
-from investigation_orchestrator import (
+from investigation.orchestrator import (
     run_ip_investigation
 )
 
-from response_controller import (
+from response.controller import (
     propose_case_response,
     execute_approved_case_response
 )
 
-from report_generator import (
+from reporting.report_generator import (
     generate_case_report
 )
 
