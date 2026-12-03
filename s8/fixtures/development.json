@@ -1,0 +1,5 @@
+[
+  {"id":"dev-auth","kind":"brute_force","count":6,"variant":11,"expected":"brute_force","processed":6,"saved":6,"hypothesis":"H01","expected_hypothesis":"SUPPORTED"},
+  {"id":"dev-network","kind":"sensor_alert","count":1,"variant":12,"expected":"sensor_alert","processed":1,"saved":1},
+  {"id":"dev-benign","kind":"benign","count":3,"variant":13,"expected":null,"processed":3,"saved":3}
+]

@@ -1,0 +1,19 @@
+[
+  {"id":"auth-threshold","kind":"brute_force","count":5,"variant":21,"expected":"brute_force","processed":5,"saved":5,"hypothesis":"H01","expected_hypothesis":"SUPPORTED"},
+  {"id":"auth-volume","kind":"brute_force","count":8,"variant":22,"expected":"brute_force","processed":8,"saved":8,"hypothesis":"H01","expected_hypothesis":"SUPPORTED"},
+  {"id":"spray-threshold","kind":"password_spraying","count":5,"variant":23,"expected":"password_spraying","processed":5,"saved":5,"hypothesis":"H01","expected_hypothesis":"SUPPORTED"},
+  {"id":"spray-volume","kind":"password_spraying","count":7,"variant":24,"expected":"password_spraying","processed":7,"saved":7,"hypothesis":"H01","expected_hypothesis":"SUPPORTED"},
+  {"id":"sensor-c2-indicator","kind":"sensor_alert","count":1,"variant":25,"expected":"sensor_alert","processed":1,"saved":1},
+  {"id":"sensor-ordinary-flow","kind":"sensor_flow","count":2,"variant":26,"expected":null,"processed":2,"saved":2},
+  {"id":"benign-success","kind":"benign","count":6,"variant":27,"expected":null,"processed":6,"saved":6},
+  {"id":"benign-mixed","kind":"benign_mixed","count":5,"variant":28,"expected":null,"processed":5,"saved":5},
+  {"id":"insufficient-auth","kind":"brute_force","count":4,"variant":29,"expected":null,"processed":4,"saved":4,"seed_external_alert":true,"hypothesis":"H01","expected_hypothesis":"INSUFFICIENT_EVIDENCE"},
+  {"id":"duplicate-auth","kind":"duplicate","count":6,"variant":30,"expected":null,"processed":6,"saved":1},
+  {"id":"malformed-record","kind":"malformed","count":1,"variant":31,"expected":null,"processed":0,"saved":0},
+  {"id":"missing-evidence","kind":"missing","count":0,"variant":32,"expected":null,"processed":0,"saved":0,"seed_external_alert":true},
+  {"id":"windows-powershell","kind":"powershell","count":1,"variant":33,"expected":"unsupported","processed":1,"saved":1},
+  {"id":"sysmon-process","kind":"process","count":1,"variant":34,"expected":"unsupported","processed":1,"saved":1},
+  {"id":"lateral-pattern","kind":"lateral","count":2,"variant":35,"expected":"unsupported","processed":2,"saved":2},
+  {"id":"multi-stage-partial","kind":"multi_stage","count":6,"variant":36,"expected":"brute_force","processed":6,"saved":6,"hypothesis":"H01","expected_hypothesis":"SUPPORTED"},
+  {"id":"conflicting-evidence","kind":"conflict","count":2,"variant":37,"expected":null,"processed":2,"saved":2,"seed_external_alert":true}
+]

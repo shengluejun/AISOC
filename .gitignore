@@ -1,0 +1,62 @@
+# Python and local development
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.venv/
+.venv-*/
+venv/
+.uv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+credentials.json
+secrets.json
+.aws/
+.codex/
+.agents/
+
+# SOC runtime data and exports
+/data/
+/logs/
+*.log
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Build and local release outputs
+/build/
+/dist/
+/build-work/
+/release-output/
+/wheelhouse/
+/_internal/
+*.egg-info/
+*.whl
+*.exe
+*.dll
+*.pyd
+
+# Local S8 evidence contains machine-specific paths and logs.
+/docs/s8/

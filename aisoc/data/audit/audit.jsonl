@@ -1,5 +1,0 @@
-{"timestamp": "2026-09-29T02:00:30.276976+00:00", "event_type": "CASE_CREATED", "case_id": "CASE-6399ec6c", "details": {"target": "198.51.100.25", "source": "mock"}}
-{"timestamp": "2026-09-29T02:00:30.280936+00:00", "event_type": "TELEMETRY_COLLECTED", "case_id": "CASE-6399ec6c", "details": {"event_count": 6}}
-{"timestamp": "2026-09-29T02:05:35.924918+00:00", "event_type": "CASE_CREATED", "case_id": "CASE-0e05f0fd", "details": {"target": "198.51.100.25", "source": "mock"}}
-{"timestamp": "2026-09-29T02:05:35.926908+00:00", "event_type": "TELEMETRY_COLLECTED", "case_id": "CASE-0e05f0fd", "details": {"event_count": 6}}
-{"timestamp": "2026-09-29T02:06:07.993292+00:00", "event_type": "INVESTIGATION_COMPLETED", "case_id": "CASE-0e05f0fd", "details": {"findings": 13, "recommendations": 17}}

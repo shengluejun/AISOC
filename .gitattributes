@@ -1,0 +1,2 @@
+# Keep working-tree and Git blob bytes comparable to the reviewed SHA-256 inventories.
+* -text

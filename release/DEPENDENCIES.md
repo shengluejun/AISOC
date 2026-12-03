@@ -1,0 +1,22 @@
+# Dependency and distribution review
+
+## Proposed source release
+
+The `v2.0.0-rc.1` proposal consists of reviewed source, docs, fixtures, tests, and build recipes. It does not ship dependency wheels or executable assets. `requirements.txt` declares the Python backend and viewer dependencies. `windows/requirements.txt` pins and hashes the Windows build wheels. The pinned inputs are build prerequisites. The artifact manifest determines which files actually ship in a frozen bundle.
+
+An AISOC source license was not present in the reviewed tree. The owner must confirm publication rights and select the source license before a public tag or release. This proposal does not grant a license on the owner's behalf. [GitHub repository licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
+
+## Local Windows artifact
+
+The inspected build used CPython 3.13.17, PySide6, PySide6 Essentials, PySide6 Addons and Shiboken6 6.11.3, PyInstaller 6.22.3, and PyInstaller hooks 2026.7. The frozen package contains CPython, Qt DLLs and plugins, Windows runtime DLLs, OpenSSL, and libffi. The CPython-provided `libcrypto-3.dll` identifies itself as OpenSSL 3.5.9. The build inventory traces Visual C++ runtime files to the Python and Qt installations, and the UCRT and 38 API-set DLLs to Windows Kits. Independent verification matched all 212 artifact files to their local manifest by filename, size and SHA-256. The executable's PE certificate table was empty. The package inventory did not contain separately named license or notice files. This is a local build, pending redistribution clearance.
+
+| Component | Redistribution review |
+| --- | --- |
+| Qt Charts and Qt Virtual Keyboard | Both DLLs are present. Qt 6.11.3 identifies these modules as GPLv3 or commercial. Verify the licensing route for the exact build and the application. An open-source distribution must satisfy applicable GPLv3 terms, including notices, license text, and Corresponding Source for the covered distribution, or use a verified commercial entitlement and compatible build. [Qt Charts](https://doc.qt.io/qt-6.11/qtcharts-index.html#licenses) · [Qt Virtual Keyboard](https://doc.qt.io/qt-6.11/qtvirtualkeyboard-index.html) · [GPLv3 terms](https://www.gnu.org/licenses/gpl-3.0.en.html) |
+| Other Qt libraries, PySide6, and Shiboken6 | Review the actual DLLs, plugins and bundled third-party components against their individual licenses. If applicable, LGPL compliance includes notices, license texts, source availability, and the applicable library replacement or relinking rights. [Qt licensing](https://doc.qt.io/qt-6.11/licensing.html) · [Qt for Python licensing](https://doc.qt.io/qtforpython-6.11/licenses.html) |
+| PyInstaller, CPython, OpenSSL, and libffi | Record the bootloader exception and applicable notices. Include the PSF license and bundled Python component notices, and match the OpenSSL and libffi license texts to the actual binaries. The PyInstaller exception does not grant rights for other bundled dependencies. [PyInstaller license](https://pyinstaller.org/en/stable/license.html) · [CPython license](https://docs.python.org/3.13/license.html) · [OpenSSL licenses](https://openssl-library.org/source/license/index.html) · [libffi license](https://github.com/libffi/libffi/blob/master/LICENSE) |
+| Microsoft runtime DLLs | Establish each runtime file's provenance and verify redistribution rights for that origin and version. [Microsoft Visual C++ redistribution guidance](https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files) |
+
+`Qt6Network.dll` is also present. Qt publishes a 6.11 patch for CVE-2026-116337, an HTTP response handling issue. Patch inclusion in this exact DLL and reachability from the packaged viewer have not been verified. Track both in the binary review. [Qt security advisory](https://www.qt.io/blog/security-issue-cve-2026-116337) · [Qt 6.11 patch archive](https://download.qt.io/archive/qt/6.11/)
+
+Before binary distribution, produce a per-file component/version inventory and applicable notices, complete a current dependency advisory review, document the source and license offers needed by the chosen licensing route, and verify the final distributable again. Use a separate GitHub release asset for the one-directory ZIP, with SHA-256 and license material alongside it. Keep the executable, DLLs, and build workspace out of Git source history. The proposed source release has no binary attachments.

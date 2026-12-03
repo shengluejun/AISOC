@@ -1,0 +1,4 @@
+# Full source runtime and test dependencies. Windows freezer pins are in release/windows/requirements.txt.
+openai>=2,<3
+requests>=2.33.0,<3
+PySide6>=6.11.3,<6.13

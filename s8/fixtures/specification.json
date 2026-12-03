@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "scoring": {
+    "unit": "isolated scenario, with additional reference, task and hypothesis denominators",
+    "positive": "supported alert family present in expected ground truth",
+    "negative": "fully scored scenario with no expected AISOC alert",
+    "multiclass": "exact observed family set compared with expected family set on supported positive scenarios",
+    "evidence_reference": "stored references resolvable, plus approved structured mock references scoped to the source alert",
+    "evidence_collection": "source alert evidence surfaced in case timeline",
+    "task_completion": "completed adaptive tasks divided by recorded task results",
+    "hypothesis": "specified production status equals fixture label",
+    "unsupported_conclusion": "confirmed status on explicit insufficient evidence cases",
+    "self_correction": "expected retrievable evidence requery recovery, counted separately from abstention and completed no-op rounds",
+    "latency": "wall-clock milliseconds; medians are observations, not model quality claims",
+    "zero_denominator": "null and omitted from gating when no applicable sample, unless a minimum sample is explicitly required"
+  },
+  "supported": ["brute_force", "password_spraying", "sensor_alert"],
+  "out_of_scope": ["standalone process detection", "standalone PowerShell detection", "lateral movement detection", "native C2 detection", "multi-stage incident classification", "real model accuracy"],
+  "thresholds": {"precision":1.0,"recall":1.0,"f1":1.0,"classification_accuracy":1.0,"evidence_reference_validity":1.0,"evidence_collection_completeness":1.0,"task_completion_rate":0.8,"hypothesis_accuracy":1.0,"unsupported_conclusion_rate_max":0.0,"self_correction_recovery_rate":1.0},
+  "performance": {
+    "event_sizes": [1000, 10000, 100000, 500000, 1000000],
+    "repeats": 3,
+    "native_ingest_run_cap_seconds": 12,
+    "snapshot_worker_cap_seconds": 18,
+    "size_budget_bytes": 268435456,
+    "worker_memory_budget_bytes": 1073741824,
+    "criteria": {"native_1000_min_events_per_second":30,"snapshot_100000_max_detection_seconds":5,"snapshot_100000_max_read_seconds":5,"small_case_max_seconds":5,"secure_query_max_seconds":5,"worker_shutdown_max_seconds":2},
+    "large_sizes": "bounded worker; skip 500000 and 1000000 if estimated serialized bytes or peak memory exceed limits. Attempt larger native writer sizes only if previous measured lower-bound scaling fits the cap."
+  }
+}
